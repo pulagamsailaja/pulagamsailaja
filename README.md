@@ -2,9 +2,9 @@
 
 **Software Engineer · Full-Stack Developer.** Computer Science graduate from the University of Central Missouri (B.S., December 2026, GPA 3.91, Summa Cum Laude). I build full-stack web apps with React, TypeScript, Node.js and PostgreSQL, and I back them with real test suites.
 
-🎯 **Currently:** graduating December 2026 and looking for entry-level Software Engineer, Full-Stack and Backend roles in the U.S. (open to relocation and to QA automation roles).
+🎯 **Currently:** graduating December 2026 and looking for entry-level Software Engineer, Full-Stack and Backend roles in the U.S. (open to relocation and to QA automation roles). Authorized to work in the U.S. on F-1 OPT.
 
-📄 [Résumé](RESUME_LINK) · 🔗 [LinkedIn](https://www.linkedin.com/in/sailaja-pulagam1407/) · ✉️ pulagamsailaja7@gmail.com
+📄 🔗 [Résumé & LinkedIn](https://www.linkedin.com/in/sailaja-pulagam1407/) · ✉️ pulagamsailaja7@gmail.com
 
 ## 🚀 Featured Projects
 
@@ -28,7 +28,7 @@ Java, Spring Boot, MySQL
 - E-commerce app with role-based access for customers and admins.
 
 ## 📄 Research
-**[Predicting Student Academic Performance Using Machine Learning Techniques](PAPER_LINK)**, IEEE SaTC 2026 (co-author, funded by a UCM Undergraduate Scholars Grant).
+**[Predicting Student Academic Performance Using Machine Learning Techniques](https://www.researchgate.net/publication/406163772_Predicting_Student_Academic_Performance_Using_Machine_Learning_Techniques)**, IEEE SaTC 2026 (co-author, funded by a UCM Undergraduate Scholars Grant).
 Compared Random Forest, XGBoost, SVR and Linear Regression on 1,044 student records; Random Forest reached **R² = 0.83** (RMSE 1.63).
 
 ## 🧰 Tech Stack
