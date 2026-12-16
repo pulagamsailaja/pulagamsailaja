@@ -1,6 +1,6 @@
 # Hi, I'm Sailaja 👋
 
-**Software Engineer · Full-Stack Developer.** Computer Science graduate from the University of Central Missouri (B.S., December 2026, GPA 3.91, Summa Cum Laude). I build full-stack web apps with React, TypeScript, Node.js and PostgreSQL, and I back them with real test suites.
+**Software Engineer · Full-Stack Developer.** Computer Science graduate from the University of Central Missouri (B.S., December 2026, GPA 3.92, Summa Cum Laude). I build full-stack web apps with React, TypeScript, Node.js and PostgreSQL, and I back them with real test suites.
 
 🎯 **Currently:** graduating December 2026 and looking for entry-level Software Engineer, Full-Stack and Backend roles in the U.S. (open to relocation and to QA automation roles). Eligible to work in the U.S. on F-1 OPT.
 
